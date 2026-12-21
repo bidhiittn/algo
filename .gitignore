@@ -6,10 +6,17 @@ __pycache__/
 *.py[cod]
 .pytest_cache/
 .streamlit/secrets.toml
-data/
-uploads/
 artifacts/
-*.zip
-*.parquet
-*.csv
+uploads/
 .DS_Store
+
+# Ignore generated/local data by default, but allow committed manifests and LFS archive payloads.
+data/*
+!data/manifests/
+!data/manifests/**
+!data/raw-archives/
+!data/raw-archives/**
+!data/manifests/UPLOAD_MANIFEST.csv
+
+# Local macro downloads and generated research artifacts are not committed.
+data/BTCUSDT_MACRO_DATA/
