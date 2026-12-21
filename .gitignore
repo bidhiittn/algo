@@ -20,3 +20,11 @@ data/*
 
 # Local macro downloads and generated research artifacts are not committed.
 data/BTCUSDT_MACRO_DATA/
+
+# Allow FRED macro data to be committed to the repository.
+!data/BTCUSDT_MACRO_DATA/
+!data/BTCUSDT_MACRO_DATA/**
+
+# Track downloaded FRED macro data
+!data/BTCUSDT_MACRO_DATA/
+!data/BTCUSDT_MACRO_DATA/**

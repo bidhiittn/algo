@@ -1,0 +1,72 @@
+{
+  "source": "Federal Reserve Bank of St. Louis FRED API",
+  "observation_start": "2022-01-01",
+  "observation_end_requested": "2026-12-21",
+  "retrieved_at_utc": "2026-12-21T19:57:55.425580+00:00",
+  "series": [
+    {
+      "name": "VIX",
+      "series_id": "VIXCLS",
+      "rows": 1295,
+      "valid_values": 1280,
+      "first_observation": "2022-01-03",
+      "last_observation": "2026-12-18",
+      "csv": "data/BTCUSDT_MACRO_DATA/01_RAW/VIX/VIXCLS.csv"
+    },
+    {
+      "name": "TREASURY_2Y",
+      "series_id": "DGS2",
+      "rows": 1294,
+      "valid_values": 1239,
+      "first_observation": "2022-01-03",
+      "last_observation": "2026-12-17",
+      "csv": "data/BTCUSDT_MACRO_DATA/01_RAW/TREASURY_2Y/DGS2.csv"
+    },
+    {
+      "name": "TREASURY_10Y",
+      "series_id": "DGS10",
+      "rows": 1294,
+      "valid_values": 1239,
+      "first_observation": "2022-01-03",
+      "last_observation": "2026-12-17",
+      "csv": "data/BTCUSDT_MACRO_DATA/01_RAW/TREASURY_10Y/DGS10.csv"
+    },
+    {
+      "name": "REAL_YIELD_10Y",
+      "series_id": "DFII10",
+      "rows": 1294,
+      "valid_values": 1239,
+      "first_observation": "2022-01-03",
+      "last_observation": "2026-12-17",
+      "csv": "data/BTCUSDT_MACRO_DATA/01_RAW/REAL_YIELD_10Y/DFII10.csv"
+    },
+    {
+      "name": "FED_FUNDS",
+      "series_id": "DFF",
+      "rows": 1812,
+      "valid_values": 1812,
+      "first_observation": "2022-01-01",
+      "last_observation": "2026-12-17",
+      "csv": "data/BTCUSDT_MACRO_DATA/01_RAW/FED_FUNDS/DFF.csv"
+    },
+    {
+      "name": "CPI",
+      "series_id": "CPIAUCSL",
+      "rows": 59,
+      "valid_values": 58,
+      "first_observation": "2022-01-01",
+      "last_observation": "2026-11-01",
+      "csv": "data/BTCUSDT_MACRO_DATA/01_RAW/CPI/CPIAUCSL.csv"
+    },
+    {
+      "name": "FED_BALANCE_SHEET",
+      "series_id": "WALCL",
+      "rows": 259,
+      "valid_values": 259,
+      "first_observation": "2022-01-05",
+      "last_observation": "2026-12-16",
+      "csv": "data/BTCUSDT_MACRO_DATA/01_RAW/FED_BALANCE_SHEET/WALCL.csv"
+    }
+  ],
+  "note": "Observation dates are not publication timestamps. Use vintage/release information for point-in-time backtesting; do not assume values were available to a strategy on the observation date."
+}
