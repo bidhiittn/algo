@@ -1,0 +1,10 @@
+.env
+*.env
+!.env.example
+*.zip
+uploads/
+.cache/
+__pycache__/
+.pytest_cache/
+macro_data/01_RAW/
+macro_data/02_PROCESSED/
