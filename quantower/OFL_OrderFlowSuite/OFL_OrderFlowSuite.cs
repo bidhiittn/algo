@@ -547,7 +547,8 @@ namespace OFLOrderFlowSuite
         {
             int now = Environment.TickCount;
             if (!recalculateIndicator && now - this.lastPaintRefresh < 80) return;
-            this.lastPaintRefresh = now;            try
+            this.lastPaintRefresh = now;
+            try
             {
                 Action refresh = () =>
                 {
