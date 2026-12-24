@@ -468,7 +468,7 @@ namespace OFLOrderFlowSuite
             }
 
             // Use trade prints (HistoryType.Last), not bid/ask quote updates.
-            HistoricalData history = this.Symbol.GetHistory(Period.TICK1, this.Symbol.HistoryType, from);
+            HistoricalData history = this.Symbol.GetHistory(Period.TICK1, HistoryType.Last, from);
             if (history == null) return;
             try
             {
