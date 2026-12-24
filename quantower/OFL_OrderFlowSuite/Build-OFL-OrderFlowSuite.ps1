@@ -1,8 +1,7 @@
 [CmdletBinding()]
 param(
     [string]$QuantowerBin = 'C:\Quantower\TradingPlatform\bin',
-    [string]$IndicatorOut = 'C:\Quantower\Settings\Scripts\Indicators\OFL_OrderFlowSuite',
-    [switch]$SkipInstall
+    [string]$IndicatorOut = 'C:\Quantower\Settings\Scripts\Indicators\OFL_OrderFlowSuite'
 )
 
 $ErrorActionPreference = 'Stop'
@@ -20,12 +19,10 @@ if ($sdk -notmatch '(^|\n)10\.') { throw '.NET 10 SDK is required because the Qu
 
 New-Item -ItemType Directory -Force -Path $IndicatorOut | Out-Null
 Write-Host 'Building OFL Order Flow Suite...'
-dotnet build $project -c Release -p:QuantowerBin="$QuantowerBin" -p:IndicatorOut="$IndicatorOut" --nologo
+dotnet build $project -c Release "-p:QuantowerBin=$QuantowerBin" "-p:IndicatorOut=$IndicatorOut" --nologo
 if ($LASTEXITCODE -ne 0) { throw 'Build failed. See compiler output above.' }
 
-if (-not $SkipInstall) {
-    $dll = Join-Path $IndicatorOut 'OFL_OrderFlowSuite.dll'
-    if (-not (Test-Path $dll)) { throw "Build output was not found: $dll" }
-    Write-Host "Installed: $dll"
-    Write-Host 'Restart Quantower or reload custom indicators to load the new indicator.'
-}
+$dll = Join-Path $IndicatorOut 'OFL_OrderFlowSuite.dll'
+if (-not (Test-Path $dll)) { throw "Build output was not found: $dll" }
+Write-Host "Installed: $dll"
+Write-Host 'Restart Quantower or reload custom indicators to load the new indicator.'
